@@ -1,0 +1,45 @@
+===== CRONTAB =====
+# Edit this file to introduce tasks to be run by cron.
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+*/5 * * * * /home/ateeq/kulup-sunucu/duyuru.sh
+===== SCRIPT SYNTAX =====
+Syntax OK
+===== CRON EXECUTION =====
+Dec 18 01:05:01 Ateeq CRON[9789]: (ateeq) CMD (/home/ateeq/kulup-sunucu/duyuru.sh)
+Dec 18 01:10:01 Ateeq CRON[9835]: (ateeq) CMD (/home/ateeq/kulup-sunucu/duyuru.sh)
+Dec 18 01:15:01 Ateeq CRON[9865]: (ateeq) CMD (/home/ateeq/kulup-sunucu/duyuru.sh)
+Dec 18 01:20:01 Ateeq CRON[9898]: (ateeq) CMD (/home/ateeq/kulup-sunucu/duyuru.sh)
+Dec 18 01:25:01 Ateeq CRON[9922]: (ateeq) CMD (/home/ateeq/kulup-sunucu/duyuru.sh)
+Dec 18 01:30:01 Ateeq CRON[9946]: (ateeq) CMD (/home/ateeq/kulup-sunucu/duyuru.sh)
+Dec 18 01:35:01 Ateeq CRON[9971]: (ateeq) CMD (/home/ateeq/kulup-sunucu/duyuru.sh)
+===== HTML UPDATE =====
+2026-12-18 01:35:01.642398454 +0300 /srv/kulup/index.html
+===== HTTP CONTENT =====
+<html><head><meta charset='utf-8'><title>Bilişim Kulübü</title></head><body>
+<h1>Bilişim Kulübü Duyuruları</h1>
+<p>Son güncelleme: Fri Dec 18 01:35:01 +03 2026 · 3 duyuru</p><ul>
+<li>18 Aralık: Linux ve Ubuntu atölyesi</li>
+<li>19 Aralık: Git ile ekip çalışması semineri</li>
+<li>20 Aralık: Bilişim Kulübü dönem sonu buluşması</li>
+</ul></body></html>
