@@ -1,0 +1,4 @@
+===== KLASOR IZINLERI =====
+drwxrwxr-x 2 ateeq kulup 4096 Dec 17 21:50 /srv/kulup
+===== KULUP GRUBU =====
+kulup:x:1001:ateeq
