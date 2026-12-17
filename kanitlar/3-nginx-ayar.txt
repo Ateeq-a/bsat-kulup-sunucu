@@ -1,0 +1,12 @@
+server {
+    listen 8569 default_server;
+    listen [::]:8569 default_server;
+
+    root /srv/kulup;
+    index index.html;
+    server_name _;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}

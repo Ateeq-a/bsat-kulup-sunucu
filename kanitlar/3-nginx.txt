@@ -1,22 +1,6 @@
-===== NGINX SERVICE =====
-active
-===== NGINX CONFIGURATION =====
-nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
-nginx: configuration file /etc/nginx/nginx.conf test is successful
-===== WEB ROOT =====
-total 4
--rw-r--r-- 1 ateeq ateeq 245 Dec 17 23:37 index.html
-===== HTTP TEST =====
-  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                 Dload  Upload   Total   Spent    Left  Speed
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   245    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
-HTTP/1.1 200 OK
-Server: nginx/1.24.0 (Ubuntu)
-Date: Thu, 17 Dec 2026 20:41:08 GMT
-Content-Type: text/html
-Content-Length: 245
-Last-Modified: Thu, 17 Dec 2026 20:37:32 GMT
-Connection: keep-alive
-ETag: "6b24480c-f5"
-Accept-Ranges: bytes
-
+● nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: enabled)
+     Active: active (running) since Thu 2026-12-17 22:31:24 +03; 1h 18min ago
+       Docs: man:nginx(8)
+    Process: 8637 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
+enabled
