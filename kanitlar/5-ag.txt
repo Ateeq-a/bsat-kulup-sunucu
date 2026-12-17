@@ -1,0 +1,18 @@
+===== LISTENING TCP PORT =====
+LISTEN 0      511           0.0.0.0:8569      0.0.0.0:*          
+LISTEN 0      511              [::]:8569         [::]:*          
+
+===== HTTP RESPONSE HEADERS =====
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   375    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Thu, 17 Dec 2026 22:38:48 GMT
+Content-Type: text/html
+Content-Length: 375
+Last-Modified: Thu, 17 Dec 2026 22:35:01 GMT
+Connection: keep-alive
+ETag: "6b246395-177"
+Accept-Ranges: bytes
+
